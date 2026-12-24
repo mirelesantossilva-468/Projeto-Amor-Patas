@@ -8,7 +8,7 @@ A página apresenta uma identidade visual voltada para o público pet e reúne i
 
 ---
 
-## 📸 Preview
+## 📸 Demonstração Visual
 
 ![Preview do projeto Amor & Patas](./assets/mockup.png)
 
